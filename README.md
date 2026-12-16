@@ -58,5 +58,4 @@ Here `sinc(β) = sin(β)/β`, with its limiting value of 1 at `β=0`. For a sing
 This is the scalar Fraunhofer far-field model for identical, equally illuminated slits. It does not model near-field propagation, slit imperfections, polarization, or partial coherence.
 
 ## License
-
-No software license is declared yet. Choose a license before publishing the repository on GitHub.
+MIT license
